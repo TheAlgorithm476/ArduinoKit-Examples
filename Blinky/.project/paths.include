@@ -1,0 +1,12 @@
+EXTENSION_MODULES_DIRECTORY=/Users/thealgorithm476/Library/Application Support/SwiftForArduino/Extensions/Modules
+SCRIPTDIR=/Applications/S4A IDE Pro.app/Contents/XPCServices/BuildEngine.xpc/Contents/Resources
+BUILD_EXTENSIONS_PATH=/Users/thealgorithm476/Library/Application Support/SwiftForArduino/Extensions/Build
+EXPORT_MODULE_DIRECTORY=/Users/thealgorithm476/Documents/SwiftForArduino/Exports
+UPLOAD_EXTENSIONS_PATH=/Users/thealgorithm476/Library/Application Support/SwiftForArduino/Extensions/Upload
+MODULE_LINK_DIRECTORIES=-L"/Users/thealgorithm476/Library/Application Support/SwiftForArduino/Extensions/Modules" -L"/Users/thealgorithm476/Library/Application Support/SwiftForArduino/S4A/422/Modules"
+MODULE_INCLUDE_DIRECTORIES=-I"/Users/thealgorithm476/Library/Application Support/SwiftForArduino/Extensions/Modules" -I"/Users/thealgorithm476/Library/Application Support/SwiftForArduino/S4A/422/Modules"
+BINDIR=/Applications/S4A IDE Pro.app/Contents/XPCServices/BuildEngine.xpc/Contents/MacOS
+SOURCE_DIR=/Users/thealgorithm476/S4A/ArduinoKit-Examples/Blinky
+CPP_EXTRA_IMPORTS=-I"/Users/thealgorithm476/Library/Application Support/SwiftForArduino/S4A/422/Modules/Arduino"
+ESCAPED_SCRIPTDIR=/Applications/S4A\ IDE\ Pro.app/Contents/XPCServices/BuildEngine.xpc/Contents/Resources
+MODULE_MAKE_DOCS_INCLUDE_DIRECTORIES=-I="/Users/thealgorithm476/Library/Application Support/SwiftForArduino/Extensions/Modules" -I="/Users/thealgorithm476/Library/Application Support/SwiftForArduino/S4A/422/Modules"
